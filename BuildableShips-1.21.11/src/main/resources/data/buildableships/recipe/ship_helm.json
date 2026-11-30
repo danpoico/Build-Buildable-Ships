@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" S ", "PPP", "S S"],
+  "key": {
+    "S": "minecraft:stick",
+    "P": "minecraft:oak_planks"
+  },
+  "result": { "id": "buildableships:ship_helm", "count": 1 }
+}

@@ -1,0 +1,5 @@
+{
+  "block.buildableships.ship_helm": "Ship Helm",
+  "container.buildableships.cargo": "Ship Cargo Hold",
+  "entity.buildableships.ship": "Ship"
+}
